@@ -57,10 +57,10 @@ redirect_from:
 
 # News
 
-- **Oct 2026** — *Grow the Harness, Not the Context* accepted to **AAAI 2027** (acceptance rate 13.2%).
-- **Sep 2026** — *A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem* accepted to **AACL-IJCNLP 2026**, Main Conference, Oral Presentation.
-- **Aug 2025** — *StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models* accepted to **ICONIP 2025**.
-- **Oct 2025** — *JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning* accepted to **IEEE BigData 2025**.
+- **2026-12** — *Grow the Harness, Not the Context* accepted to **AAAI 2027** (acceptance rate 13.2%).
+- **2026-10** — *A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem* accepted to **AACL-IJCNLP 2026**, Main Conference, Oral Presentation.
+- **2025-07** — *StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models* accepted to **ICONIP 2025**.
+- **2025-10** — *JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning* accepted to **IEEE BigData 2025**.
 
 <span class="anchor" id="publications"></span>
 
