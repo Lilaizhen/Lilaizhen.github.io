@@ -36,7 +36,7 @@ redirect_from:
 # Research
 
 <div class="research">
-<p class="research__statement">My work asks how to make LLM agents both capable and controllable — where do agent systems break under adversarial pressure, and what can be fixed at inference time versus in the surrounding system? A2M shows that tool metadata alone is enough to hijack an MCP agent (mean ASR 74.4%), which motivates StreamGuard, a decoding-time defense that cuts attack success to 1.7% without fine-tuning. Growing Harness takes the next step: moving recurring control logic out of inference and into reusable code, raising task success from 23.6% to 42.2% while cutting inference cost by up to 98.6%.</p>
+<p class="research__statement">My work asks how to make LLM agents both capable and controllable. The central question is where agent systems break under adversarial pressure — and whether the fix belongs at inference time, in the surrounding system, or both. I approach this by first mapping the attack surface, then closing gaps at inference time, and finally redesigning the agent scaffold so less depends on inference in the first place.</p>
 <ul class="research__threads">
   <li class="research__thread">
     <span class="research__label">Agent Security</span>
@@ -57,10 +57,10 @@ redirect_from:
 
 # News
 
-- **2026-12** — *Grow the Harness, Not the Context* accepted to **AAAI 2027** (acceptance rate 13.2%).
-- **2026-10** — *A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem* accepted to **AACL-IJCNLP 2026**, Main Conference, Oral Presentation.
-- **2025-07** — *StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models* accepted to **ICONIP 2025**.
-- **2025-10** — *JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning* accepted to **IEEE BigData 2025**.
+- **2026/12** — *Grow the Harness, Not the Context* accepted to **AAAI 2027** (acceptance rate 13.2%).
+- **2026/10** — *A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem* accepted to **AACL-IJCNLP 2026**, Main Conference, Oral Presentation.
+- **2025/07** — *StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models* accepted to **ICONIP 2025**.
+- **2025/10** — *JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning* accepted to **IEEE BigData 2025**.
 
 <span class="anchor" id="publications"></span>
 
