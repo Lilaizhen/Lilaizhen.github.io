@@ -36,15 +36,15 @@ redirect_from:
 # Research
 
 <div class="research">
-<p class="research__statement">My work asks how to make LLM agents both capable and controllable. The central question is where agent systems break under adversarial pressure — and whether the fix belongs at inference time, in the surrounding system, or both. I approach this by first mapping the attack surface, then closing gaps at inference time, and finally redesigning the agent scaffold so less depends on inference in the first place.</p>
+<p class="research__statement">I work on LLM safety and agent systems, with a focus on making them more secure and more efficient.</p>
 <ul class="research__threads">
-  <li class="research__thread">
-    <span class="research__label">Agent Security</span>
-    <p class="research__desc">Attack surfaces in MCP-based agent systems; black-box adversarial manipulation of tool selection and execution traces. → <em>A2M (AACL-IJCNLP 2026)</em></p>
-  </li>
   <li class="research__thread">
     <span class="research__label">LLM Safety</span>
     <p class="research__desc">Decoding-time defenses against jailbreak attacks; inference-level intervention without fine-tuning. → <em>StreamGuard (ICONIP 2025), JADE (IEEE BigData 2025)</em></p>
+  </li>
+  <li class="research__thread">
+    <span class="research__label">Agent Security</span>
+    <p class="research__desc">Attack surfaces in MCP-based agent systems; black-box adversarial manipulation of tool selection and execution traces. → <em>A2M (AACL-IJCNLP 2026)</em></p>
   </li>
   <li class="research__thread">
     <span class="research__label">Agent Efficiency</span>
