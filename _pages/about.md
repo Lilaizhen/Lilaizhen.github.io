@@ -77,7 +77,7 @@ Designed and implemented **A2M (Attraction to Manipulation)**, a two-stage black
 
 ## Agent Efficiency - Growing Harness
 
-[Paper](https://arxiv.org/abs/2609.26760)
+**AAAI 2027 (Accepted)**. Acceptance rate: 13.2%. [Paper](https://arxiv.org/abs/2609.26760)
 
 Designed and implemented **Growing Harness**, a failure-guided framework that starts from a strategy-free scaffold and incrementally grows into an executable agent harness through function-level execution traces and localized code edits. This shifts recurring control logic from LLM inference to reusable program code. Across six benchmark-model settings, it achieved a mean task success rate of **42.2%**, compared with **23.6%** for a ReAct-style Tool-Calling baseline, while reducing LLM calls by **76.0-91.8%** and inference cost by **74.4-98.6%**.
 
@@ -88,20 +88,18 @@ Designed and implemented **Growing Harness**, a failure-guided framework that st
 
 # Publications
 
-1. **A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem**  
+1. **Grow the Harness, Not the Context: From Strategy-Free Scaffolds to Reusable Specialist Agents**<br>
+   <u>Laizhen Li</u>, Jiarui Li, Juanjuan Zhao, Kejiang Ye, Ye Li, Cheng-zhong Xu, and Xitong Gao.<br>
+   **AAAI 2027 (Accepted)**. Acceptance rate: 13.2%. [Paper](https://arxiv.org/abs/2609.26760)
+
+2. **A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem**<br>
    <u>Laizhen Li</u>, Xuan Wang, Peicheng Zhao, Juanjuan Zhao, Kejiang Ye, Cheng-zhong Xu, and Xitong Gao.<br>
    **AACL-IJCNLP 2026 (Main Conference, Oral Presentation)**. [Paper](https://arxiv.org/abs/2609.26761)
 
-2. **StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models**  
+3. **StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models**<br>
    <u>Laizhen Li</u>, Xitong Gao, Xuan Wang, Juanjuan Zhao, and Kejiang Ye.<br>
    **ICONIP 2025**. [Paper](https://doi.org/10.1007/978-981-95-4109-6_21)
 
-3. **JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning**  
+4. **JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning**<br>
    Peicheng Zhao, <u>Laizhen Li</u>, Xitong Gao, Juanjuan Zhao, and Kejiang Ye.<br>
    **IEEE BigData 2025**. [Paper](https://doi.org/10.1109/BigData66926.2025.11400893)
-
-# Manuscripts
-
-1. **Grow the Harness, Not the Context: From Strategy-Free Scaffolds to Reusable Specialist Agents**  
-   <u>Laizhen Li</u>, Jiarui Li, Juanjuan Zhao, Kejiang Ye, Ye Li, Cheng-zhong Xu, and Xitong Gao.
-   [Paper](https://arxiv.org/abs/2609.26760)
