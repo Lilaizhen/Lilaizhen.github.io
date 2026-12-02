@@ -3,8 +3,8 @@ main:
   - title: "About"
     url: "/#about-me"
 
-  - title: "Selected Works"
-    url: "/#selected-works"
+  - title: "News"
+    url: "/#news"
 
   - title: "Publications"
     url: "/#publications"

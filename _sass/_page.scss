@@ -94,6 +94,18 @@
     line-height: 1.5;
   }
 
+  &__status {
+    display: inline-block;
+    margin: 0.45em 0 0.15em;
+    padding: 0.18em 0.65em;
+    font-family: $sans-serif;
+    font-size: $type-size-6;
+    line-height: 1.5;
+    color: $gray;
+    border: 1px solid $border-color;
+    border-radius: 999px;
+  }
+
   &__address {
     color: $gray;
     font-size: $type-size-6;

@@ -9,6 +9,7 @@
 title                    : "Laizhen Li"
 description              : "Research on LLM safety, agent security, and efficient agent systems."
 repository               : "Lilaizhen/Lilaizhen.github.io"
+url                      : "https://lilaizhen.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -22,10 +23,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Laizhen Li"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              :
-  location         :
-  employer         :
+  avatar           : "images/laizhen-li.png"
+  bio              : "Master's student at UCAS / SIAT. Research on LLM safety, agent security, and efficient agent systems. Applying to CS PhD programs for Fall 2027."
+  location         : "Shenzhen, China"
+  employer         : "Shenzhen Institutes of Advanced Technology, CAS"
   address:
     - "F-building, 10th floor"
     - "Xueyuan Avenue No. 1068, Nanshan District"
