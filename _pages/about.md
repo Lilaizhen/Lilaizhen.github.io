@@ -40,7 +40,7 @@ redirect_from:
 <ul class="research__threads">
   <li class="research__thread">
     <span class="research__label">LLM Safety</span>
-    <p class="research__desc">Decoding-time defenses against jailbreak attacks; inference-level intervention without fine-tuning. → <em>StreamGuard (ICONIP 2025), JADE (IEEE BigData 2025)</em></p>
+    <p class="research__desc">Decoding-time defenses against jailbreak attacks; inference-level intervention without fine-tuning. → <em>StreamGuard (ICONIP 2025)</em></p>
   </li>
   <li class="research__thread">
     <span class="research__label">Agent Security</span>
@@ -60,7 +60,6 @@ redirect_from:
 - **2026/12** — *Grow the Harness, Not the Context* accepted to **AAAI 2027** (acceptance rate 13.2%).
 - **2026/10** — *A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem* accepted to **AACL-IJCNLP 2026**, Main Conference, Oral Presentation.
 - **2025/07** — *StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models* accepted to **ICONIP 2025**.
-- **2025/10** — *JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning* accepted to **IEEE BigData 2025**.
 
 <span class="anchor" id="publications"></span>
 
@@ -69,12 +68,12 @@ redirect_from:
 <div class="pub">
 <p class="pub__title">Grow the Harness, Not the Context: From Strategy-Free Scaffolds to Reusable Specialist Agents</p>
 <p class="pub__authors"><strong>Laizhen Li</strong>, Jiarui Li, Juanjuan Zhao, Kejiang Ye, Ye Li, Cheng-zhong Xu, and Xitong Gao.</p>
-<p class="pub__meta"><strong>AAAI 2027</strong> (Accepted). Acceptance rate: 13.2%. <a href="https://arxiv.org/abs/2609.26760">Paper</a></p>
+<p class="pub__meta"><strong>AAAI 2027</strong> (Accepted). Acceptance rate: 13.2%. <a href="{{ '/files/Growing-Harness-AAAI2027.pdf' | relative_url }}">Paper</a></p>
+<details class="pub__more">
+<summary>Details</summary>
 <a class="pub__figure" href="{{ '/images/selected-works/growing-harness.png' | relative_url }}" target="_blank" rel="noopener">
 <img src="{{ '/images/selected-works/growing-harness.png' | relative_url }}" alt="Growing Harness framework: a minimal scaffold grows through failure tracing, localized code repairs, and held-out evaluation with rollback." width="1543" height="718" loading="lazy" decoding="async">
 </a>
-<details class="pub__more">
-<summary>Abstract</summary>
 <p>Designed and implemented <strong>Growing Harness</strong>, a failure-guided framework that starts from a strategy-free scaffold and incrementally grows into an executable agent harness through function-level execution traces and localized code edits. This shifts recurring control logic from LLM inference to reusable program code. Across six benchmark-model settings, it achieved a mean task success rate of <strong>42.2%</strong>, compared with <strong>23.6%</strong> for a ReAct-style Tool-Calling baseline, while reducing LLM calls by <strong>76.0–91.8%</strong> and inference cost by <strong>74.4–98.6%</strong>.</p>
 </details>
 </div>
@@ -82,12 +81,12 @@ redirect_from:
 <div class="pub">
 <p class="pub__title">A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem</p>
 <p class="pub__authors"><strong>Laizhen Li</strong>, Xuan Wang, Peicheng Zhao, Juanjuan Zhao, Kejiang Ye, Cheng-zhong Xu, and Xitong Gao.</p>
-<p class="pub__meta"><strong>AACL-IJCNLP 2026</strong> (Main Conference, Oral Presentation). <a href="https://arxiv.org/abs/2609.26761">Paper</a> · <a href="https://github.com/Lilaizhen/A2M">Code</a></p>
+<p class="pub__meta"><strong>AACL-IJCNLP 2026</strong> (Main Conference, Oral Presentation). <a href="https://aclanthology.org/2026.aacl-long.206/">Paper</a> · <a href="https://github.com/Lilaizhen/A2M">Code</a></p>
+<details class="pub__more">
+<summary>Details</summary>
 <a class="pub__figure" href="{{ '/images/selected-works/a2m.png' | relative_url }}" target="_blank" rel="noopener">
 <img src="{{ '/images/selected-works/a2m.png' | relative_url }}" alt="A2M framework: metadata optimization in the Attraction phase and trace-guided payload refinement in the Manipulation phase." width="1368" height="1029" loading="lazy" decoding="async">
 </a>
-<details class="pub__more">
-<summary>Abstract</summary>
 <p>Designed and implemented <strong>A2M (Attraction to Manipulation)</strong>, a two-stage black-box attack that optimizes tool metadata to increase selection likelihood and then refines return payloads using execution traces to manipulate downstream reasoning. On LiveMCPBench, A2M achieved a mean ASR of <strong>74.4%</strong> across information exfiltration, unauthorized environment modification, and reasoning derailment objectives, and increased token consumption by <strong>32.4×</strong> on a separate token-wasting objective. The optimized attacks also transferred effectively to unseen models.</p>
 </details>
 </div>
@@ -96,19 +95,13 @@ redirect_from:
 <p class="pub__title">StreamGuard: A Streaming-based Defense Against Jailbreaking Attacks in Large Language Models</p>
 <p class="pub__authors"><strong>Laizhen Li</strong>, Xitong Gao, Xuan Wang, Juanjuan Zhao, and Kejiang Ye.</p>
 <p class="pub__meta"><strong>ICONIP 2025</strong>. <a href="https://doi.org/10.1007/978-981-95-4109-6_21">Paper</a> · <a href="https://github.com/Lilaizhen/StreamGuard">Code</a></p>
+<details class="pub__more">
+<summary>Details</summary>
 <a class="pub__figure" href="{{ '/images/selected-works/streamguard.png' | relative_url }}" target="_blank" rel="noopener">
 <img src="{{ '/images/selected-works/streamguard.png' | relative_url }}" alt="StreamGuard workflow: self-review of partial generations followed by continuation or safety prompt insertion." width="1445" height="1020" loading="lazy" decoding="async">
 </a>
-<details class="pub__more">
-<summary>Abstract</summary>
 <p>Designed and implemented <strong>StreamGuard</strong>, a lightweight, plug-and-play decoding-time defense against jailbreak attacks. StreamGuard self-reviews partial generations and inserts safety prompts when unsafe content is detected, without fine-tuning. Across six model-attack settings, it achieved a mean attack success rate of <strong>1.7%</strong>, compared with <strong>20.3%</strong> for the strongest defense baseline and <strong>60.3%</strong> without defense.</p>
 </details>
-</div>
-
-<div class="pub">
-<p class="pub__title">JADE: Jailbreak-Aware Dynamic Defense Enhancer for LLMs via Reinforcement Learning</p>
-<p class="pub__authors">Peicheng Zhao, <strong>Laizhen Li</strong>, Xitong Gao, Juanjuan Zhao, and Kejiang Ye.</p>
-<p class="pub__meta"><strong>IEEE BigData 2025</strong>. <a href="https://doi.org/10.1109/BigData66926.2025.11400893">Paper</a></p>
 </div>
 
 <span class="anchor" id="education"></span>
