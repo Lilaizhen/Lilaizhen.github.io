@@ -67,7 +67,7 @@ redirect_from:
 
 <div class="pub">
 <p class="pub__title">Grow the Harness, Not the Context: From Strategy-Free Scaffolds to Reusable Specialist Agents</p>
-<p class="pub__authors"><strong>Laizhen Li</strong>, Jiarui Li, Juanjuan Zhao, Kejiang Ye, Ye Li, Cheng-zhong Xu, and Xitong Gao.</p>
+<p class="pub__authors"><strong>Laizhen Li</strong>*, Jiarui Li*, Juanjuan Zhao, Kejiang Ye, Ye Li, Cheng-zhong Xu, and Xitong Gao. (<em>*Equal contribution</em>)</p>
 <p class="pub__meta"><strong>AAAI 2027</strong> (Accepted). Acceptance rate: 13.2%. <a href="{{ '/files/Growing-Harness-AAAI2027.pdf' | relative_url }}">Paper</a></p>
 <details class="pub__more">
 <summary>Details</summary>
@@ -81,13 +81,13 @@ redirect_from:
 <div class="pub">
 <p class="pub__title">A2M: Trace-Optimized Agent Hijacking in the MCP Ecosystem</p>
 <p class="pub__authors"><strong>Laizhen Li</strong>, Xuan Wang, Peicheng Zhao, Juanjuan Zhao, Kejiang Ye, Cheng-zhong Xu, and Xitong Gao.</p>
-<p class="pub__meta"><strong>AACL-IJCNLP 2026</strong> (Main Conference, Oral Presentation). <a href="https://aclanthology.org/2026.aacl-long.206/">Paper</a> · <a href="https://github.com/Lilaizhen/A2M">Code</a></p>
+<p class="pub__meta"><strong>AACL-IJCNLP 2026</strong> (Main Conference, Oral Presentation), pp. 4562–4580. <a href="https://aclanthology.org/2026.aacl-long.206/">Paper</a> · <a href="{{ '/files/A2M-AACL-IJCNLP2026.pdf' | relative_url }}">PDF</a> · <a href="https://github.com/Lilaizhen/A2M">Code</a></p>
 <details class="pub__more">
 <summary>Details</summary>
 <a class="pub__figure" href="{{ '/images/selected-works/a2m.png' | relative_url }}" target="_blank" rel="noopener">
 <img src="{{ '/images/selected-works/a2m.png' | relative_url }}" alt="A2M framework: metadata optimization in the Attraction phase and trace-guided payload refinement in the Manipulation phase." width="1368" height="1029" loading="lazy" decoding="async">
 </a>
-<p>Designed and implemented <strong>A2M (Attraction to Manipulation)</strong>, a two-stage black-box attack that optimizes tool metadata to increase selection likelihood and then refines return payloads using execution traces to manipulate downstream reasoning. On LiveMCPBench, A2M achieved a mean ASR of <strong>74.4%</strong> across information exfiltration, unauthorized environment modification, and reasoning derailment objectives, and increased token consumption by <strong>32.4×</strong> on a separate token-wasting objective. The optimized attacks also transferred effectively to unseen models.</p>
+<p>Designed and implemented <strong>A2M (Attraction to Manipulation)</strong>, a two-stage black-box attack that optimizes tool metadata to increase selection likelihood and then refines return payloads using execution traces to manipulate downstream reasoning. On LiveMCPBench, A2M achieved a mean ASR of <strong>74.4%</strong> across information exfiltration, unauthorized environment modification, and reasoning derailment objectives, and increased weighted token cost by <strong>32.4×</strong> on a separate cognitive-DoS objective. The optimized attacks also transferred effectively to unseen models.</p>
 </details>
 </div>
 
